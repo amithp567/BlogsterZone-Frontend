@@ -103,7 +103,7 @@ const Navbar = ({ onMenuClick }) => {
             {menuOpen && (
                 <>
                     <div
-                        className="fixed inset-0 top-16 bg-black/10 -z-10"
+                        className="fixed inset-0 top-16-z-10"
                         onClick={() => setMenuOpen(false)}
                     />
 
