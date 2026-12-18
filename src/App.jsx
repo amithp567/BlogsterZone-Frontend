@@ -9,6 +9,10 @@ import PublicRoute from './components/PublicRoute';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Home from './pages/Home';
+import CreateBlog from './pages/CreateBlog';
+import BlogDetail from './pages/BlogDetail'
+import MyBlogs from './pages/MyBlogs';
+import EditBlog from './pages/EditBlog';
 
 const App = () => {
   return (
@@ -25,6 +29,10 @@ const App = () => {
 
       <Route element={<ProtectedRoute />}>
         <Route element={<MainLayout />}>
+          <Route path='/blogs/create' element={<CreateBlog/>} />  
+          <Route path="/blogs/:blogId" element={<BlogDetail />} />
+          <Route path="/blogs/my" element={<MyBlogs />} />  
+          <Route path="/blogs/:blogId/edit" element={<EditBlog />} />
         </Route>
       </Route>
 
